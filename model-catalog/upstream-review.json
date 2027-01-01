@@ -1235,11 +1235,11 @@
     "deepseek/deepseek-v4-flash": "2026-09-10",
     "deepseek/deepseek-chat": "2026-07-24",
     "deepseek/deepseek-reasoner": "2026-07-24",
+    "mistral/codestral-latest": "2026-12-31",
     "cerebras/llama3.1-8b": "2026-05-27",
     "gemini/gemini-4-argon": "2026-12-15"
   },
   "upcoming_deprecations": {
-    "mistral/codestral-latest": "2026-12-31",
     "anthropic/claude-opus-4-5": "2027-01-22"
   },
   "unlisted_upstream_keys": [
@@ -1537,8 +1537,8 @@
   ],
   "upstream_source": {
     "repository": "BerriAI/litellm",
-    "commit": "2bf0b12890a7575e12f68eee7929be246f99a05e",
+    "commit": "391486c0fa3b7fba3b5db50919d82f7023859519",
     "path": "model_prices_and_context_window.json",
-    "sha256": "9ad832f77e94c63de6b776f927f04277b23ea3cb7873d8d0f954b9defd2432af"
+    "sha256": "a7aceee9e9585d18ddf14bd81c5b46254f72b3a70d5798348b47abafc6217f56"
   }
 }
